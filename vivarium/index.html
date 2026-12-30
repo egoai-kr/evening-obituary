@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100f0d">
+<title>VIVARIUM — 비바리움 | 김선일</title>
+<meta name="description" content="우주비행사의 몸에서 피어난 작은 생태계. 김선일의 SF 시네마틱 비바리움 본편과 제작 과정.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="planet" viewBox="0 0 52 48"><g fill="none" stroke="currentColor" stroke-width="1.55" transform="rotate(-32 26 24)"><circle cx="26" cy="24" r="15.6"/><ellipse cx="26" cy="24" rx="26" ry="6.1"/><path d="M13 15Q24 7 37 15M11 19Q26 12 41 19M12 30Q25 38 40 30"/></g><circle cx="40" cy="5" r="2.1" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" stroke="currentColor" fill="none" stroke-width="1.45"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" stroke="currentColor" fill="none" stroke-width="1.65"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3.8q0-1.5 1.5-.75l14 8.1q1.2.85 0 1.7l-14 8.1Q6 21.7 6 20.2Z" fill="currentColor"/></symbol>
+</svg>
+<a class="skip" href="#film">본편으로 이동</a>
+<header id="nav">
+<a class="brand" href="#top" aria-label="비바리움 첫 화면"><svg><use href="#planet"/></svg>VIVARIUM</a>
+<nav id="menu"><a href="#about">작품 소개</a><a href="#film">본편 감상</a><a href="#making">제작 과정</a></nav>
+<a class="youtube" href="https://youtu.be/5qaFozc-buQ" target="_blank" rel="noopener">YouTube <svg><use href="#out"/></svg></a>
+<button id="hamb" aria-label="메뉴 열기" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<main>
+<section class="hero" id="top" aria-label="비바리움 영화 스틸">
+<div class="backstage" aria-hidden="true">
+<div class="slide live"><img src="media/host.webp" alt="" fetchpriority="high"></div>
+<div class="slide"><img src="media/orbit.webp" alt=""></div>
+<div class="slide"><img src="media/crossing.webp" alt=""></div>
+<div class="slide"><img src="media/garden.webp" alt=""></div>
+<div class="slide"><img src="media/growth.webp" alt=""></div>
+</div>
+<div class="hero-copy">
+<div class="over"><i></i> A FILM BY SUNIL KIM</div>
+<h1>VIVARIUM</h1>
+<p>한 사람의 죽음이<br>한 세계의 시작이 된다.</p>
+<div class="actions"><button class="start"><svg><use href="#play"/></svg>본편 재생<span>01:09</span></button><a href="#making">제작 과정 <svg><use href="#arrow"/></svg></a></div>
+</div>
+<div class="browse">
+<div class="counter">
+<button id="prev" aria-label="이전 스틸"><svg><use href="#arrow"/></svg></button>
+<div class="number"><strong id="num">01</strong><span></span>05</div>
+<button id="next" aria-label="다음 스틸"><svg><use href="#arrow"/></svg></button>
+<span id="stillname" aria-live="polite">숙주화</span></div>
+<div class="stills" role="group" aria-label="대표 이미지 선택">
+<button aria-label="숙주화" aria-pressed="true"><img src="media/host.webp" alt=""></button>
+<button aria-label="궤도" aria-pressed="false"><img src="media/orbit.webp" alt=""></button>
+<button aria-label="붉은 황무지" aria-pressed="false"><img src="media/crossing.webp" alt=""></button>
+<button aria-label="환각의 정원" aria-pressed="false"><img src="media/garden.webp" alt=""></button>
+<button aria-label="증식" aria-pressed="false"><img src="media/growth.webp" alt=""></button>
+</div>
+</div>
+</section>
+<section id="about" class="about">
+<div class="wrap synopsis">
+<div><div class="over"><i></i> ABOUT THE FILM</div><h2>그녀가 찾아 헤맨 세계는<br>어디에서 시작됐을까.</h2></div>
+<div class="story"><p>지구를 대신할 행성을 찾아 떠난 우주비행사. 붉은 황무지에 홀로 남은 그녀의 눈앞에 푸른 나비 한 마리가 나타난다. 손을 내밀자 메마른 땅이 꽃으로 뒤덮인다.</p>
+<p>수백 년 뒤, 헬멧 안에는 백골만 남아 있다. 한때 그녀를 지키던 우주복은 이제 수많은 생명을 품은 작은 세계다.</p>
+<dl><div><dt>연출</dt><dd>김선일</dd></div><div><dt>장르</dt><dd>SF 시네마틱</dd></div><div><dt>제작</dt><dd>2026</dd></div><div><dt>러닝타임</dt><dd>1분 9초</dd></div></dl></div>
+</div></section>
+<section class="wrap panel" id="film">
+<div class="cap"><div><div class="over"><i></i> THE FILM</div><h2>본편 감상</h2></div><a class="goto" href="https://youtu.be/5qaFozc-buQ" target="_blank" rel="noopener">YouTube에서 보기 <svg><use href="#out"/></svg></a></div>
+<div class="cinema">
+<div class="screen"><video id="movie" poster="media/lost.webp" controls playsinline preload="auto" aria-label="비바리움 본편"></video>
+<button class="bigplay" aria-label="처음부터 본편 재생"><svg><use href="#play"/></svg></button>
+<output id="loading" hidden aria-live="polite" style="position:absolute;left:50%;top:64%;transform:translate(-50%,-50%);background:#14120fce;border-radius:3px;padding:5px 14px;font-size:14px;white-space:nowrap">영상 준비 중</output><p id="fallback" hidden style="z-index:3">재생이 어려우면 <a href="https://youtu.be/5qaFozc-buQ" target="_blank" rel="noopener">YouTube에서 감상하세요 ↗</a></p></div>
+<div class="chapters"><h3>장면 선택</h3>
+<button data-time="0" aria-current="true"><img src="media/orbit.webp" alt=""><span>궤도 진입</span><time>00:00</time></button>
+<button data-time="11.25"><img src="media/lost.webp" alt=""><span>붉은 황무지</span><time>00:11</time></button>
+<button data-time="25.1"><img src="media/collapse.webp" alt=""><span>마지막 걸음</span><time>00:25</time></button>
+<button data-time="48.45"><img src="media/garden.webp" alt=""><span>환각의 정원</span><time>00:48</time></button>
+<button data-time="61.28"><img src="media/skull.webp" alt=""><span>숙주화</span><time>01:01</time></button>
+</div></div></section>
+<section class="wrap panel" id="making">
+<div class="cap"><div><div class="over"><i></i> BEHIND THE SCENES</div><h2>제작 과정</h2></div></div>
+<div class="tabs" role="tablist" aria-label="제작 과정 선택">
+<button role="tab" id="t0" aria-controls="p0" aria-selected="true">배경 합성</button>
+<button role="tab" id="t1" aria-controls="p1" aria-selected="false">리깅 보정</button>
+<button role="tab" id="t2" aria-controls="p2" aria-selected="false">조명 비교</button>
+<button role="tab" id="t3" aria-controls="p3" aria-selected="false">숙주화 연출</button></div>
+<article role="tabpanel" id="p0" aria-labelledby="t0">
+<figure class="plate"><img src="media/mars.jpg" alt="원경에 사용한 암석 지대와 태양"><img src="media/walk117.jpg" alt="3D 지형과 우주비행사를 합성한 보행 테스트"><figcaption>배경 원본 <span>합성 테스트</span></figcaption></figure>
+<div class="essay"><small>01　/　ENVIRONMENT</small><h3>사진 속 먼 산과<br>발밑의 지형 잇기</h3><p>우주비행사가 실제로 디딜 땅은 3D로 만들고, 그 너머에는 풍경 사진을 세웠습니다. 두 지형의 경계가 드러나지 않도록 Blender에서 사진의 밝기와 대비를 조절했습니다.</p><button data-seek="20.5">본편에서 보기　00:20 <svg><use href="#arrow"/></svg></button></div>
+</article>
+<article role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+<figure class="rig"><img src="media/walk.svg" alt="Blender의 다섯 보행 자세에서 추출한 우주복 메시와 좌우 관절"><figcaption>왼쪽 다리 <span>오른쪽 다리</span></figcaption></figure>
+<div class="essay"><small>02　/　CHARACTER RIG</small><h3>경사면에서도<br>절뚝이는 걸음 살리기</h3><p>우주복의 팔과 다리를 인물의 골격에 맞춰 변형했습니다. 절뚝이는 동작은 리그에 남겨 두고, 발이 지면에서 뜨는 구간은 캐릭터 전체의 높이로 보정했습니다. 235프레임에 걸쳐 일곱 곳에 위치 키를 넣었습니다.</p><button data-seek="22">본편에서 보기　00:22 <svg><use href="#arrow"/></svg></button></div>
+</article>
+<article role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+<figure class="compare">
+<div class="split"><img src="media/light2.webp" alt="그늘을 밝힌 우주복"><img class="before" src="media/light1.webp" alt="역광으로 어두워진 우주복"><span class="knob">‹　›</span><input type="range" min="0" max="100" value="50" aria-label="조명 보정 전후 비교"></div>
+<figcaption>보정 전 <span>보정 후</span></figcaption></figure>
+<div class="essay"><small>03　/　LIGHTING</small><h3>역광 속에서<br>팔의 윤곽 살리기</h3><p>첫 렌더에서는 몸통과 팔이 하나의 검은 덩어리처럼 보였습니다. 헬멧 가장자리에 맺힌 햇빛은 유지하면서 그늘을 밝혀 팔꿈치와 장갑의 경계를 살렸습니다.</p><p class="tip">세로선을 좌우로 움직여 비교해 보세요.</p></div>
+</article>
+<article role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+<figure class="match"><img src="media/butterfly.webp" alt="손끝으로 날아온 나비"><img src="media/skull.webp" alt="생태계에 둘러싸인 헬멧 속 백골"><figcaption>손끝의 나비 <span>수백 년 후</span></figcaption></figure>
+<div class="essay"><small>04　/　EDITING</small><h3>손끝에서 헬멧으로,<br>수백 년을 건너는 컷</h3><p>손에 나비가 닿을 듯한 순간, 꽃과 균류에 둘러싸인 헬멧으로 화면을 전환했습니다. 우주복을 따라 자란 생명을 가까이 보여 준 뒤 다시 뒤로 물러나, 한 사람의 몸이 작은 생태계가 된 모습을 드러냈습니다.</p><button data-seek="58">본편에서 보기　00:58 <svg><use href="#arrow"/></svg></button></div>
+</article>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><svg><use href="#planet"/></svg>VIVARIUM</a><small>© 2026 SUNIL KIM</small><a href="#top">맨 위로 ↑</a></footer>
+<script src="app.js"></script>
+</body></html>
